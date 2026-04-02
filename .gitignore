@@ -1,0 +1,6 @@
+.env
+client_secrets.json
+yt_credentials.json
+__pycache__/
+downloads/
+logs/
